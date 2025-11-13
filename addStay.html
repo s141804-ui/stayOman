@@ -1,0 +1,70 @@
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 ">
+    <title> StayOman Home</title>
+    <link rel="stylesheet" href="style.css">
+     <style>
+        label {
+        display: block;
+        margin: 10px 0 5px;
+        font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <div class="logo-container">
+                    <img src="logo.png" alt="StayOman logo" class="logo">
+                    <h2>StayOman</h2>
+                    <nav>
+                    <a href="index.html">Home</a>
+                    <a href="aboutUs.html">About Us</a>
+                    <a href="contact.html">Contact Us</a>
+                    <a href="allStays.html">all Stays</a>
+                    <a href="addStay.html">Add your Stay</a>
+                    <a href="review.html">Reviews</a>
+                    <a href="Blog.html">Travel tips</a>
+                    </nav>
+            </div>
+        </div>
+    </header>
+    <br/>
+    <br/>
+    <br/>
+    <section>
+         <form action="https://httpbin.org/get" method="get">
+            <label>Rest house name:</label>
+            <input type="text" name="stay name" requaired><br/><br/>
+            <label>Location(governorate)</label>
+            <select name="location">
+                <option>Muscat</option>
+                <option>Aldakhiliyah</option>
+                <option>Dhofar</option>
+                <option>Alburaimi</option>
+                <option>Alsharqiyah North</option>
+                <option>Alsharqiyah south</option>
+                <option>AlDhahirah</option>
+                <option>AlBatinah North</option>
+                <option>AlBatinah south</option>
+                <option>Musandam</option>
+                <option>AlWusta</option>
+            </select><br/><br/>
+            <label>Facilities:</label><br/>
+            <textarea name="Facilities" rows="3" cols="50"></textarea><br/><br/>
+            <label>Others:</label>
+            <input type="checkbox" name="Others" value="pool">Swimming pool
+            <input type="checkbox" name="Others" value="wi-fi">Wi-Fi
+            <input type="checkbox" name="Others" value="parking">Parking<br/><br/>
+            <label>Price per night</label>
+            <input type="number" name="price" min="10"><br/><br/>
+            <label>Contact number:</label>
+            <input type="text" name="contact"><br/><br/>
+            <label>social media links</label>
+            <input type="text" name="links"><br/><br/>
+            <input type="submit" value="submit"><br/><br/>
+         </form>
+    </section>
+    <footer>
+        <p>  2025 StayOman | Design By Team StayOman</p>
+    </footer>
+</body>
